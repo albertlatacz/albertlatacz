@@ -20,4 +20,4 @@ Here are some stats on my GitHub career in the last **14** years:
 - **35** submitted pull requests.
 - **55** issues opened.
 - **52** personal repos.
-- **8** public repos contributed to.
+- **7** public repos contributed to.
