@@ -16,7 +16,7 @@ Here are some stats on my GitHub career in the last **14** years:
 ![Other](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23ededed&message=Other%EF%B8%B13.2%25)
 
 - **13657** pushed commits.
-- **1340** stars on my projects.
+- **1341** stars on my projects.
 - **35** submitted pull requests.
 - **55** issues opened.
 - **51** personal repos.
